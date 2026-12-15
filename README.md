@@ -65,6 +65,9 @@ I'm a Malawian **software engineer** working on **data systems** and **digital h
 <img width="49%" src="https://github-profile-roan.vercel.app/api?username=madzalo&card_width=495&show_icons=true&rank_icon=github&hide=issues&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D0A1A&title_color=B7A8FF&text_color=F7F6FB&icon_color=7B5CFF&ring_color=7B5CFF" alt="GitHub stats" />
 <img width="49%" src="https://streak-stats.demolab.com?user=madzalo&card_width=495&card_height=170&hide_border=true&background=0D0A1A&ring=7B5CFF&fire=B7A8FF&currStreakNum=F7F6FB&sideNums=F7F6FB&currStreakLabel=B7A8FF&sideLabels=B7A8FF&dates=8F84B8&stroke=4A2BD6" alt="GitHub streak" />
 
+<img width="49%" src="./assets/languages.svg" alt="Most used languages" />
+<img width="49%" src="./assets/activity.svg" alt="Contribution activity over the last year" />
+
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=madzalo&color=7B5CFF&style=flat-square&label=Profile+views" alt="Profile views" />

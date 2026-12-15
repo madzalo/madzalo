@@ -1,0 +1,54 @@
+name: Refresh profile cards
+
+# Builds two README cards once a day and commits them, so the profile serves
+# static copies that load instantly:
+#  - assets/languages.svg: the top-languages card, which takes longer to build
+#    than GitHub's image proxy waits (~4s), so it can't be loaded live.
+#  - assets/activity.svg: a contribution line chart drawn by
+#    scripts/activity_chart.py from the GitHub contribution calendar.
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-cards.yml"
+      - "scripts/activity_chart.py"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Languages card
+        env:
+          CARD_URL: "https://github-profile-roan.vercel.app/api/top-langs/?username=madzalo&layout=compact&langs_count=6&card_width=495&hide_border=true&bg_color=0D0A1A&title_color=B7A8FF&text_color=F7F6FB&custom_title=Most%20Used%20Languages"
+        run: |
+          mkdir -p assets
+          # Keep the previous copy if the service is down or returns an error card.
+          if curl -fsSL --retry 5 --retry-delay 10 --max-time 90 "$CARD_URL" -o /tmp/languages.svg \
+             && grep -q 'lang-name' /tmp/languages.svg; then
+            mv /tmp/languages.svg assets/languages.svg
+          else
+            echo "::warning::Languages card not refreshed"
+          fi
+
+      - name: Contribution chart
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f query='query { user(login: "madzalo") { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } } } }' > /tmp/calendar.json
+          python3 scripts/activity_chart.py /tmp/calendar.json assets/activity.svg
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || { git commit -m "Refresh profile cards"; git push; }
