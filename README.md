@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B0C5E,55:4A2BD6,100:7B5CFF&height=220&section=header&text=Resten%20Madzalo&fontSize=52&fontColor=F7F6FB&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Data%20Systems%20%C2%B7%20Digital%20Health&descSize=18&descAlignY=58" width="100%" alt="Resten Madzalo, Software Engineer, Data Systems, Digital Health" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B0C5E,55:4A2BD6,100:7B5CFF&height=220&section=header&text=Resten%20Madzalo&fontSize=52&fontColor=F7F6FB&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Data%20Systems%20%C2%B7%20Digital%20Health%20%C2%B7%20Fintech&descSize=18&descAlignY=58" width="100%" alt="Resten Madzalo, Software Engineer, Data Systems, Digital Health, Fintech" />
 
 <a href="https://madzalo.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=500&size=20&pause=1200&color=B7A8FF&center=true&vCenter=true&width=640&lines=Designing%2C+building+and+shipping+reliable+systems;Tech+lead+for+Malawi's+national+child+protection+system;Supply+chain+software+used+in+25%2B+countries;Rust+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+DHIS2" alt="Designing, building and shipping reliable systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=500&size=20&pause=1200&color=B7A8FF&center=true&vCenter=true&width=640&lines=Designing%2C+building+and+shipping+reliable+systems;Tech+lead+for+Malawi's+national+child+protection+system;Supply+chain+software+used+in+25%2B+countries;Workflow+and+approvals+platform+for+banking;Rust+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+DHIS2" alt="Designing, building and shipping reliable systems" />
 </a>
 
 <br/><br/>
@@ -17,7 +17,9 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Purple%20Heart.png" width="32" alt="" /> About
 
-I'm a Malawian **software engineer** working on **data systems** and **digital health**. I lead the technical work behind Malawi's national **Child Protection Management Information System** and **Project HOPE's Global Supply Chain system**, and I build end to end: data models, APIs and pipelines, analytics dashboards, and the cloud deployments that keep them running.
+I'm a Malawian **software engineer** working across **data systems**, **digital health** and **fintech**. I lead the technical work behind Malawi's national **Child Protection Management Information System** and **Project HOPE's Global Supply Chain system**. In fintech, I architected a workflow and approvals platform for the **banking sector**, and I'm building **Vaultra**, a foundation for secure apps with payments built in.
+
+I build end to end: data models, APIs and pipelines, analytics dashboards, and the cloud deployments that keep them running.
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32" alt="" /> Tech Stack
 
